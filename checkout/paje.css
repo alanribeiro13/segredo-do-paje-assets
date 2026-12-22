@@ -163,6 +163,11 @@ html:not([class*="paje-kit-"]) .custom-checkout .item-image:has(img[src^="data:"
     border-width: 1.5px !important; box-shadow: 0 4px 0 #c9a979; margin-bottom: 14px;
   }
   .custom-checkout .box-resume { border: 0 !important; }
-  .custom-checkout .resume-description { display: none !important; }
+
   html[class*="paje-kit-"] .custom-checkout .item-image { width: 60px !important; height: 60px !important; min-width: 60px; }
 }
+
+/* nome da loja: some o "UnicoPag" */
+.resume-description { display: none !important; }
+.-store-name { font-size: 0 !important; }
+.-store-name::after { content: "Segredo do Pajé"; font-size: 13px; }
