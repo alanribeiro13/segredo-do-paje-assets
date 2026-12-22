@@ -168,6 +168,6 @@ html:not([class*="paje-kit-"]) .custom-checkout .item-image:has(img[src^="data:"
 }
 
 /* nome da loja: some o "UnicoPag" */
-.resume-description { display: none !important; }
+.resume-description { font-size: 0 !important; line-height: 0 !important; height: 0 !important; margin: 0 !important; overflow: hidden !important; visibility: hidden !important; }
 .-store-name { font-size: 0 !important; }
 .-store-name::after { content: "Segredo do Pajé"; font-size: 13px; }
